@@ -4,6 +4,13 @@ Pipeline de Engenharia de Dados construído no **Databricks** com **Delta Lake**
 
 Projeto desenvolvido em grupo durante a **Pós-Graduação em Engenharia de Dados** da **Universidade de Fortaleza (Unifor)**, com foco em ingestão, transformação, modelagem analítica e carga incremental.
 
+🛠️ Tecnologias Utilizadas
+
+- Databricks (Workspace & Notebooks)
+- Delta Lake (armazenamento ACID e suporte a cargas incrementais)
+- PySpark & Spark SQL
+- Arquitetura Medalhão (Bronze, Silver e Gold)
+
 ---
 
 ## 🏗️ Arquitetura do Pipeline
