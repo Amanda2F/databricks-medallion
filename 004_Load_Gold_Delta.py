@@ -57,16 +57,6 @@ display(dim_produto_df)
 
 # COMMAND ----------
 
-
-'''
-# Apaga a pasta com todo o conteúdo e recria a estrutura vazia
-caminho_pasta = f"{gold_path}/vendas_delta"
-dbutils.fs.rm(caminho_pasta, recurse=True)
-dbutils.fs.mkdirs(caminho_pasta)
-'''
-
-# COMMAND ----------
-
 # MAGIC %md
 # MAGIC ### Criação da Dimensão Categoria
 
