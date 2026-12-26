@@ -42,4 +42,4 @@ Projeto desenvolvido em grupo na Pós-Graduação em Engenharia de Dados — Uni
 
 - Amanda Ferreira — [GitHub](https://github.com/Amanda2F) · [LinkedIn](https://linkedin.com/in/amanda-fferreira)
 - Arthur Natureza - [GitHub](https://github.com/arthurnatureza) · [LinkedIn](https://www.linkedin.com/in/arthurnatureza)
-- Carina Timbó - [GitHub](https://github.com/carinatimbo) · [LinkedIn](ttps://www.linkedin.com/in/data-engineer-carina-timbo)
+- Carina Timbó - [GitHub](https://github.com/carinatimbo) · [LinkedIn](https://www.linkedin.com/in/data-engineer-carina-timbo)
